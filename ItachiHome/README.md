@@ -9,7 +9,8 @@ Home, disable a package, enable an accessibility helper, or modify your previous
 - All three supplied JPEGs, rotated upright at runtime, filling the TV with a slight center crop.
 - Five-minute rotation, including time spent in apps; one wallpaper remains decoded at a time.
 - Four dock apps: Live TV, Netflix, Prime Video, YouTube. Installed TV apps appear below.
-- White vector symbols / wordmarks without tile boxes; unfamiliar apps use white initials.
+- White vector symbols / dock wordmarks without tile boxes. The lower app grid uses pictograms
+  (star, play, film, browser, folder, gamepad, cast, music, settings); unknown apps use a nine-dot symbol.
   These are simplified marks, not an extracted official monochrome icon collection.
 - Focused logo grows and its name appears below. A red radial spotlight follows focus.
 - A clock with vertically rolling seconds, updated each second with a short animation.
